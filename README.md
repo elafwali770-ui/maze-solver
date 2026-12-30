@@ -63,6 +63,17 @@ When an image window opens, press any key to continue.
 | step4.py | Morphology and binary grid | grid.npy |
 | step5.py | BFS search and drawing | solution.png |
 
+## Screenshots
+
+### Input maze
+![Input maze](maze.jpg)
+
+### After thresholding
+![Walls](walls.png)
+
+### Solution
+![Solution](solution.png)
+
 ## Project Type
 
 Course Project - Image Processing
